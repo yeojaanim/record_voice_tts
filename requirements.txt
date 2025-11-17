@@ -1,2 +1,4 @@
 chatterbox-tts==0.1.4
 ml_dtypes==0.5.3
+audiorecorder==0.1
+streamlit==1.51.0
